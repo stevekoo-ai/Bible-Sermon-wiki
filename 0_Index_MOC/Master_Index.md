@@ -78,6 +78,7 @@ Automated index of all research, sermons, and shared assets.
 - [[2026-11-21_성경속대표기도_공동체를대신한기도_R6]]
 - [[2026-11-21_성경속대표기도_공동체를대신한기도_R7]]
 - [[2026-11-21_성경속대표기도_공동체를대신한기도_R8]]
+- [[2026-12-06_오드리세션정리_11월-12월_묵상과나눔]]
 
 
 ## Old Testament Exegesis
